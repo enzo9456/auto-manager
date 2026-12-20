@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "AUTO MANAGER",
+    "slug": "auto-manager",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "backgroundColor": "#090D16"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "it.automanager.app"
+    },
+    "android": {
+      "package": "it.automanager.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#090D16"
+      }
+    },
+    "plugins": [
+      "@react-native-async-storage/async-storage"
+    ]
+  }
+}
